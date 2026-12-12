@@ -1,0 +1,15 @@
+Данные карты
+
+Natural Earth
+https://www.naturalearthdata.com/
+Общественное достояние
+https://www.naturalearthdata.com/about/terms-of-use/
+
+Ukraine — Subnational Administrative Boundaries (COD-AB), ADM1
+State Scientific Production Enterprise Kartographia and OCHA Ukraine
+https://data.humdata.org/dataset/cod-ab-ukr
+Creative Commons Attribution 3.0 IGO
+https://creativecommons.org/licenses/by/3.0/igo/
+
+Civil Atlas объединяет, упрощает и проецирует эти данные. Контур России
+показан по статье 65 Конституции РФ.
