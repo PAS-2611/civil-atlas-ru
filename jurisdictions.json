@@ -23558,31 +23558,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "statusLabels": {
-      "ru": "Территория по законодательству РФ",
-      "en": "Territory under Russian law"
-    },
-    "statusNote": {
-      "ru": "В статье 65 Конституции РФ Республика Крым, город федерального значения Севастополь, Донецкая Народная Республика, Луганская Народная Республика, Запорожская и Херсонская области указаны как субъекты Российской Федерации. На карте России эти территории показаны в её составе. Генеральная Ассамблея ООН придерживается иной позиции.",
-      "en": "Article 65 of the Russian Constitution lists the Republic of Crimea, the federal city of Sevastopol, the Donetsk People’s Republic, the Luhansk People’s Republic, and Zaporizhzhia and Kherson regions as constituent entities of the Russian Federation. The Russia outline includes them on this map. The UN General Assembly takes a different position."
-    },
-    "statusReferences": [
-      {
-        "title": "Конституция РФ, ст. 65",
-        "titleEn": "Russian Constitution, Art. 65",
-        "url": "https://www.minjust.gov.ru/ru/documents/8011/"
-      },
-      {
-        "title": "Резолюция Генассамблеи ООН 68/262",
-        "titleEn": "UN General Assembly Resolution 68/262",
-        "url": "https://mandates.un.org/mandate/A/RES/68/262"
-      },
-      {
-        "title": "Резолюция Генассамблеи ООН ES-11/4",
-        "titleEn": "UN General Assembly Resolution ES-11/4",
-        "url": "https://mandates.un.org/mandate/A/RES/ES-11/4"
-      }
-    ],
     "sources": [
       {
         "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/",
@@ -28867,31 +28842,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "statusLabels": {
-      "ru": "Территориальный охват на карте",
-      "en": "Territorial coverage on the map"
-    },
-    "statusNote": {
-      "ru": "Контур Украины в этой версии карты учитывает территорию России по статье 65 Конституции РФ. Позиция Генеральной Ассамблеи ООН изложена в резолюциях ниже. Карточка содержит ссылки на украинское законодательство.",
-      "en": "In this edition the Ukraine outline reflects the depiction of Russia’s territory under Article 65 of the Russian Constitution. The UN General Assembly’s position is set out in the resolutions below. This record provides links to Ukrainian legislation."
-    },
-    "statusReferences": [
-      {
-        "title": "Конституция РФ, ст. 65",
-        "titleEn": "Russian Constitution, Art. 65",
-        "url": "https://www.minjust.gov.ru/ru/documents/8011/"
-      },
-      {
-        "title": "Резолюция Генассамблеи ООН 68/262",
-        "titleEn": "UN General Assembly Resolution 68/262",
-        "url": "https://mandates.un.org/mandate/A/RES/68/262"
-      },
-      {
-        "title": "Резолюция Генассамблеи ООН ES-11/4",
-        "titleEn": "UN General Assembly Resolution ES-11/4",
-        "url": "https://mandates.un.org/mandate/A/RES/ES-11/4"
-      }
-    ],
     "sources": [
       {
         "url": "https://zakon.rada.gov.ua/laws/show/435-15#Text",
