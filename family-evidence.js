@@ -38,7 +38,7 @@ const normalize = value => String(value ?? '').toLocaleLowerCase().replace(/ё/g
 const search = byId('evidenceSearch');
 const differences = byId('evidenceDifferences');
 const list = byId('evidenceEntries');
-const cacheVersion = '20261215-rf';
+const cacheVersion = '20261215-rf-r2';
 
 function sourceHTML(source) {
  const licence = source.license && source.licenseUrl;

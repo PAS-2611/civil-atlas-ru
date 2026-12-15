@@ -39797,21 +39797,21 @@
     "unMembership": "observer-related",
     "catalogGroup": "non-un",
     "statusLabels": {
-      "ru": "Ватикан; Святой Престол — наблюдатель ООН",
+      "ru": "Независимое государство",
       "en": "Vatican City; the Holy See is a UN observer"
     },
     "statusNote": {
-      "ru": "Наблюдателем ООН является Святой Престол. Эта карточка посвящена законодательству государства-города Ватикан; международную правосубъектность Святого Престола и территориальную юрисдикцию Ватикана следует различать.",
+      "ru": "Россия поддерживает дипломатические отношения со Святым Престолом.\n\nГенеральная Ассамблея ООН определила права Святого Престола как государства-наблюдателя, не являющегося членом ООН.",
       "en": "The Holy See holds UN observer status. This record concerns the law of Vatican City State; the Holy See’s international legal personality is distinct from Vatican City’s territorial jurisdiction."
     },
     "statusReferences": [
       {
-        "title": "United Nations — Non-Member States",
-        "url": "https://www.un.org/en/about-us/non-member-states"
+        "title": "Дипломатические отношения",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2009/12/03/0760/01803.html"
       },
       {
-        "title": "Vatican — Legge sulle fonti del diritto",
-        "url": "https://www.vatican.va/roman_curia/labour_office/docs/documents/ulsa_b16_1_it.html"
+        "title": "Резолюция ГА ООН 58/314",
+        "url": "https://docs.un.org/ru/A/RES/58/314"
       }
     ],
     "mapAvailable": true,
@@ -40268,17 +40268,21 @@
     "unMembership": "observer",
     "catalogGroup": "non-un",
     "statusLabels": {
-      "ru": "Государство — наблюдатель ООН, не член ООН",
+      "ru": "Независимое государство, признанное Россией",
       "en": "UN non-member observer state"
     },
     "statusNote": {
-      "ru": "Государство Палестина имеет статус государства-наблюдателя, не являющегося членом ООН. Статус наблюдателя не равен членству.",
+      "ru": "Россия признаёт Государство Палестина суверенным и независимым государством.\n\nГенеральная Ассамблея ООН предоставила Палестине статус государства-наблюдателя, не являющегося членом ООН.",
       "en": "The State of Palestine is a UN non-member observer state. Observer status is distinct from UN membership."
     },
     "statusReferences": [
       {
-        "title": "United Nations — Non-Member States",
-        "url": "https://www.un.org/en/about-us/non-member-states"
+        "title": "Позиция России при ООН",
+        "url": "https://russiaun.ru/en/news/cm_sr2911"
+      },
+      {
+        "title": "Резолюция ГА ООН 67/19",
+        "url": "https://docs.un.org/ru/A/RES/67/19"
       }
     ],
     "mapAvailable": true,
@@ -40529,23 +40533,21 @@
     "unMembership": "non-member",
     "catalogGroup": "non-un",
     "statusLabels": {
-      "ru": "Отдельная правовая система · позиция России",
+      "ru": "Де-факто юрисдикция",
       "en": "Separate legal system · Russia’s position"
     },
     "statusNote": {
-      "ru": "Россия придерживается принципа «одного Китая» и считает Тайвань частью Китая. Отдельная карточка содержит акты, публикуемые для применения на Тайване. Тайвань не является членом ООН.",
+      "ru": "Россия не признаёт независимость Тайваня и рассматривает его как неотъемлемую часть Китая.\n\nГенеральная Ассамблея ООН признаёт представителей правительства КНР единственными законными представителями Китая в ООН. Вопрос о территориальном статусе Тайваня в резолюции прямо не разрешён.",
       "en": "Russia follows the one-China principle and regards Taiwan as part of China. This separate record lists legislation published for application in Taiwan. Taiwan is not a UN member."
     },
     "statusReferences": [
       {
-        "title": "Совместное заявление России и Китая от 4 февраля 2022 года",
-        "titleEn": "Russia–China Joint Statement of 4 February 2022",
-        "url": "https://ru.china-embassy.gov.cn/rus/zegx_0/202504/t20250430_11613740.htm"
+        "title": "Указ Президента РФ № 1072",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_131978/"
       },
       {
-        "title": "Список государств-членов ООН",
-        "titleEn": "UN Member States",
-        "url": "https://www.un.org/en/about-us/member-states"
+        "title": "Резолюция ГА ООН 2758",
+        "url": "https://docs.un.org/ru/A/RES/2758%28XXVI%29"
       }
     ],
     "mapAvailable": true,
@@ -40981,33 +40983,21 @@
     "catalogGroup": "non-un",
     "unMembership": "non-member",
     "statusLabels": {
-      "ru": "Де-факто юрисдикция · Россия не признаёт независимость",
+      "ru": "Де-факто юрисдикция",
       "en": "De facto jurisdiction · Russia does not recognise independence"
     },
     "statusNote": {
-      "ru": "Российская Федерация считает Косово частью Сербии и не признаёт его независимости. Ссылки на публикации де-факто администрации приведены для справки о местных нормах.",
+      "ru": "Россия не признаёт независимость Косова и рассматривает его как часть территории Сербии.\n\nГенеральная Ассамблея ООН поддерживает диалог между сторонами, не определяя окончательный статус Косова.",
       "en": "The Russian Federation regards Kosovo as part of Serbia and does not recognise its independence. The links to publications of the de facto authorities are provided as references to local rules."
     },
     "statusReferences": [
       {
-        "title": "Позиция МИД России от 17 сентября 2026 года",
-        "titleEn": "Russian Foreign Ministry position, 17 September 2026",
+        "title": "Позиция МИД России",
         "url": "https://www.interfax.ru/interview/1116496"
       },
       {
-        "title": "Резолюция Совета Безопасности ООН 1244 (1999)",
-        "titleEn": "UN Security Council Resolution 1244 (1999)",
-        "url": "https://docs.un.org/S/RES/1244%281999%29"
-      },
-      {
-        "title": "Консультативное заключение Международного суда ООН от 22 июля 2010 года",
-        "titleEn": "ICJ advisory opinion of 22 July 2010",
-        "url": "https://www.icj-cij.org/case/141"
-      },
-      {
-        "title": "Одобрение проекта гражданского кодекса в Приштине, 4 декабря 2026 года",
-        "titleEn": "Draft civil code approved in Pristina, 4 December 2026",
-        "url": "https://kryeministri.rks-gov.net/en/news/mbledhja-e-pesembedhjete-15-e-qeverise-se-kosoves/"
+        "title": "Резолюция ГА ООН 64/298",
+        "url": "https://docs.un.org/ru/A/RES/64/298"
       }
     ],
     "nonTerritorial": false,
@@ -41095,17 +41085,21 @@
     "catalogGroup": "non-un",
     "unMembership": "non-member",
     "statusLabels": {
-      "ru": "Де-факто турко-кипрская администрация",
+      "ru": "Де-факто юрисдикция",
       "en": "De facto Turkish Cypriot administration"
     },
     "statusNote": {
-      "ru": "Территория на севере Кипра. Резолюция СБ ООН 541(1983) отвергла юридическую действительность декларации отдельного государства и призвала не признавать иного кипрского государства, кроме Республики Кипр. Местные наименования издателей сохранены как названия источников.",
+      "ru": "Россия не признаёт независимость Северного Кипра и рассматривает его как часть территории Республики Кипр.\n\nГенеральная Ассамблея ООН подтверждает территориальную целостность Республики Кипр.",
       "en": "Area in northern Cyprus. UNSC resolution 541(1983) rejected the legal validity of the separate-state declaration and called on States not to recognise any Cypriot State other than the Republic of Cyprus. Local publisher names identify sources only."
     },
     "statusReferences": [
       {
-        "title": "UNSC Resolution541(1983) — official Cyprus government reproduction",
-        "url": "https://www.gov.cy/pio/en/documents/important-security-council-resolutions/resolution-541-1983/"
+        "title": "Резолюция СБ ООН 541",
+        "url": "https://docs.un.org/ru/S/RES/541%281983%29"
+      },
+      {
+        "title": "Резолюция ГА ООН 37/253",
+        "url": "https://docs.un.org/ru/A/RES/37/253"
       }
     ],
     "nonTerritorial": false,
@@ -41209,19 +41203,17 @@
       "en": "Independent state recognised de jure by Russia"
     },
     "statusNote": {
-      "ru": "Республика Абхазия признана Российской Федерацией в качестве суверенного и независимого государства указом Президента РФ от 26 августа 2008 года № 1260. Ссылки ведут к актам и публикациям органов этого государства. Позиция Генеральной Ассамблеи ООН изложена в резолюции 79/292.",
+      "ru": "Россия признаёт Республику Абхазия суверенным и независимым государством.\n\nГенеральная Ассамблея ООН рассматривает Абхазию как часть территории Грузии.",
       "en": "Russia recognised the Republic of Abkhazia as a sovereign and independent state by Presidential Decree No. 1260 of 26 August 2008. The links lead to legislation and publications of its authorities. UN General Assembly Resolution 79/292 sets out the Assembly’s position."
     },
     "statusReferences": [
       {
-        "title": "Указ Президента РФ от 26 августа 2008 года № 1260",
-        "titleEn": "Russian Presidential Decree No. 1260 of 26 August 2008",
-        "url": "https://www.prlib.ru/item/432396"
+        "title": "Указ Президента РФ № 1260",
+        "url": "https://base.garant.ru/2566891/"
       },
       {
-        "title": "Резолюция Генассамблеи ООН 79/292",
-        "titleEn": "UN General Assembly Resolution 79/292",
-        "url": "https://digitallibrary.un.org/record/4084086?ln=ru"
+        "title": "Резолюция ГА ООН 80/264",
+        "url": "https://docs.un.org/ru/A/RES/80/264"
       }
     ],
     "nonTerritorial": false,
@@ -41305,19 +41297,17 @@
       "en": "Independent state recognised de jure by Russia"
     },
     "statusNote": {
-      "ru": "Республика Южная Осетия признана Российской Федерацией в качестве суверенного и независимого государства указом Президента РФ от 26 августа 2008 года № 1261. Ссылки ведут к актам и публикациям органов этого государства. Позиция Генеральной Ассамблеи ООН изложена в резолюции 79/292.",
+      "ru": "Россия признаёт Республику Южная Осетия суверенным и независимым государством.\n\nГенеральная Ассамблея ООН рассматривает Южную Осетию как часть территории Грузии.",
       "en": "Russia recognised the Republic of South Ossetia as a sovereign and independent state by Presidential Decree No. 1261 of 26 August 2008. The links lead to legislation and publications of its authorities. UN General Assembly Resolution 79/292 sets out the Assembly’s position."
     },
     "statusReferences": [
       {
-        "title": "Указ Президента РФ от 26 августа 2008 года № 1261",
-        "titleEn": "Russian Presidential Decree No. 1261 of 26 August 2008",
-        "url": "https://www.prlib.ru/item/432397"
+        "title": "Указ Президента РФ № 1261",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_79562/"
       },
       {
-        "title": "Резолюция Генассамблеи ООН 79/292",
-        "titleEn": "UN General Assembly Resolution 79/292",
-        "url": "https://digitallibrary.un.org/record/4084086?ln=ru"
+        "title": "Резолюция ГА ООН 80/264",
+        "url": "https://docs.un.org/ru/A/RES/80/264"
       }
     ],
     "nonTerritorial": false,
@@ -41420,21 +41410,21 @@
     "catalogGroup": "non-un",
     "unMembership": "non-member",
     "statusLabels": {
-      "ru": "Де-факто администрация в приднестровском регионе Молдовы",
+      "ru": "Де-факто юрисдикция",
       "en": "De facto administration in Moldova’s Transnistrian region"
     },
     "statusNote": {
-      "ru": "Документы правительства Молдовы рассматривают урегулирование в рамках её международно признанных границ. Генеральный секретарь ООН подтверждает необходимость соблюдения территориальной целостности Молдовы. Местные источники приведены без признания государственности.",
+      "ru": "Россия не признаёт независимость Приднестровья и рассматривает его как часть территории Молдовы.\n\nГенеральная Ассамблея ООН подтверждает территориальную целостность Республики Молдова.",
       "en": "Moldovan government documents frame settlement within Moldova’s internationally recognised borders. The UN Secretary-General has affirmed Moldova’s territorial integrity. Local sources are included without recognition of statehood."
     },
     "statusReferences": [
       {
-        "title": "Government of Moldova — Transnistrian settlement meeting,September 2026",
-        "url": "https://gov.md/en/comunicate-de-presa-bpr/new-working-meeting-political-representatives-negotiation-process-0"
+        "title": "Позиция МИД России",
+        "url": "https://www.interfax.ru/russia/837743"
       },
       {
-        "title": "UN Secretary-General — remarks in Chişinău,9May 2022",
-        "url": "https://www.un.org/sg/en/content/sg/press-encounter/2022-05-09/secretary-generals-remarks-the-media-chisinau-moldova"
+        "title": "Резолюция ГА ООН 72/282",
+        "url": "https://docs.un.org/ru/A/RES/72/282"
       }
     ],
     "nonTerritorial": false,
@@ -41510,25 +41500,21 @@
     "catalogGroup": "non-un",
     "unMembership": "non-member",
     "statusLabels": {
-      "ru": "Свободная ассоциация с Новой Зеландией; не член ООН",
+      "ru": "Самоуправляемое государство",
       "en": "Free association with New Zealand; not a UN member"
     },
     "statusNote": {
-      "ru": "Самоуправление в свободной ассоциации с Новой Зеландией. Секретариат ООН признаёт самостоятельную полную договорную правоспособность с 1992 года; членство в специализированных учреждениях не является членством в ООН.",
+      "ru": "Острова Кука находятся в свободной ассоциации с Новой Зеландией.\n\nГенеральная Ассамблея ООН подтвердила достижение Островами Кука полного внутреннего самоуправления.",
       "en": "Self-governing in free association with New Zealand. The UN Secretariat recognized full treaty-making capacity in 1992; specialized-agency membership is distinct from UN membership."
     },
     "statusReferences": [
       {
-        "title": "UN Treaty Collection — Historical information: Cook Islands and Niue",
-        "url": "https://treaties-prod.un.org/pages/HistoricalInfo.aspx?clang=_en"
+        "title": "Статус юрисдикции",
+        "url": "https://www.mfat.govt.nz/en/countries-and-regions/australia-and-pacific/cook-islands"
       },
       {
-        "title": "UN — Small Island Developing States: non-UN members",
-        "url": "https://www.un.org/en/conferences/small-islands"
-      },
-      {
-        "title": "Cook Islands Ministry of Foreign Affairs — Who we are",
-        "url": "https://mfai.gov.ck/about-us/who-we-are/"
+        "title": "Резолюция ГА ООН 2064",
+        "url": "https://docs.un.org/ru/A/RES/2064%28XX%29"
       }
     ],
     "nonTerritorial": false,
@@ -41658,25 +41644,21 @@
     "catalogGroup": "non-un",
     "unMembership": "non-member",
     "statusLabels": {
-      "ru": "Свободная ассоциация с Новой Зеландией; не член ООН",
+      "ru": "Самоуправляемое государство",
       "en": "Free association with New Zealand; not a UN member"
     },
     "statusNote": {
-      "ru": "Свободная ассоциация с Новой Зеландией. Секретариат ООН признаёт полную договорную правоспособность Ниуэ с 1994 года; это не членство в ООН.",
+      "ru": "Ниуэ находится в свободной ассоциации с Новой Зеландией.\n\nГенеральная Ассамблея ООН подтвердила реализацию народом Ниуэ права на самоопределение в форме самоуправления.",
       "en": "In free association with New Zealand. The UN Secretariat recognized Niue's full treaty-making capacity in 1994; this is not UN membership."
     },
     "statusReferences": [
       {
-        "title": "UN Treaty Collection — Historical information",
-        "url": "https://treaties-prod.un.org/pages/HistoricalInfo.aspx?clang=_en"
+        "title": "Статус юрисдикции",
+        "url": "https://www.mfat.govt.nz/en/countries-and-regions/australia-and-pacific/niue"
       },
       {
-        "title": "Government of Niue — Government",
-        "url": "https://www.gov.nu/government"
-      },
-      {
-        "title": "UN — Small Island Developing States: non-UN members",
-        "url": "https://www.un.org/en/conferences/small-islands"
+        "title": "Резолюция ГА ООН 3285",
+        "url": "https://docs.un.org/ru/A/RES/3285%28XXIX%29"
       }
     ],
     "nonTerritorial": false,
@@ -41797,25 +41779,21 @@
     "catalogGroup": "non-un",
     "unMembership": "non-member",
     "statusLabels": {
-      "ru": "Суверенное образование без собственной территории; наблюдатель ООН",
+      "ru": "Суверенный субъект международного права",
       "en": "Sovereign entity without its own territory; UN observer"
     },
     "statusNote": {
-      "ru": "Особый суверенный субъект международного права и католический религиозный орден. Статус наблюдателя ООН не означает статус государства. Наблюдатель при Генеральной Ассамблее ООН по резолюции 48/265; не государство — член ООН. Резиденции в Риме обладают экстерриториальным статусом, что не делает их самостоятельной государственной территорией. Не путать с Республикой Мальта (MT).",
+      "ru": "Россия поддерживает официальные отношения с Суверенным Мальтийским орденом.\n\nГенеральная Ассамблея ООН предоставила Ордену статус наблюдателя.",
       "en": "A distinct sovereign subject of international law and Catholic religious order. UN observer status does not establish statehood. A UN General Assembly observer under resolution 48/265, not a UN Member State. Its extraterritorial seats in Rome do not constitute an independent national territory. Distinct from the Republic of Malta (MT)."
     },
     "statusReferences": [
       {
-        "title": "Order of Malta — official FAQ",
-        "url": "https://www.orderofmalta.int/about-the-order-of-malta/faq/"
+        "title": "Отношения с Россией",
+        "url": "https://russiaembassy.orderofmalta.int/en/relations-with-russia/"
       },
       {
-        "title": "UN General Assembly — resolution 48/265 observer status",
-        "url": "https://digitallibrary.un.org/record/161740?ln=en"
-      },
-      {
-        "title": "UN Juridical Yearbook 1994, chapterVI, opinion 34: entities other than States",
-        "url": "https://legal.un.org/unjuridicalyearbook/pdfs/english/by_volume/1994/chpVI.pdf"
+        "title": "Резолюция ГА ООН 48/265",
+        "url": "https://digitallibrary.un.org/record/161740?ln=ru"
       }
     ],
     "nonTerritorial": true,
@@ -41888,21 +41866,21 @@
     "catalogGroup": "non-un",
     "unMembership": "non-member",
     "statusLabels": {
-      "ru": "Образование ограниченного признания, вне ООН",
+      "ru": "Де-факто юрисдикция",
       "en": "Entity with limited recognition; not a UN member"
     },
     "statusNote": {
-      "ru": "Отдельная фактическая правовая юрисдикция с ограниченным международным признанием. Документы ООН 2026 года отражают реакцию на признание Израилем; IGAD подтверждает позицию о территориальной целостности Сомали. Карточка не определяет суверенитет или границы.",
+      "ru": "Россия не признаёт независимость Сомалиленда и рассматривает его как часть территории Сомали.\n\nГенеральная Ассамблея ООН исходит из принципа территориальной целостности и единства Сомали.",
       "en": "A separate de facto legal jurisdiction with limited international recognition. UN documents from 2026 address Israel’s recognition; IGAD maintains its position on Somalia’s territorial integrity. This record does not determine sovereignty or boundaries."
     },
     "statusReferences": [
       {
-        "title": "UN DPPA — regional risks following Israel's recognition of Somaliland,15 January 2026",
-        "url": "https://dppa.un.org/en/speeches-and-statements/asg-khiari-warns-security-council-of-regional-risks-following-israels"
+        "title": "Позиция России при ООН",
+        "url": "https://russiaun.ru/ru/news/unsc_291225"
       },
       {
-        "title": "IGAD — Somalia's sovereignty and territorial integrity,18 June 2026",
-        "url": "https://igad.int/igad-calls-for-restraint-and-respect-for-somalias-sovereignty-amid-emerging-developments/"
+        "title": "Резолюция ГА ООН 57/154",
+        "url": "https://docs.un.org/ru/A/RES/57/154"
       }
     ],
     "nonTerritorial": false,

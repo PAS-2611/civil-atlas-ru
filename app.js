@@ -174,7 +174,8 @@ function alternativeHTML(s){
 }
 function jurisdictionStatusHTML(c){
  if(!c.statusLabels)return '';
- return `<details class="jurisdiction-status"><summary>${escapeHTML(c.statusLabels.ru)}</summary><p>${escapeHTML(c.statusNote?.ru||'')}</p>${(c.statusReferences||[]).map(r=>`<a href="${safeLink(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(r.title)} ↗</a>`).join('')}</details>`;
+ const paragraphs=(c.statusNote?.ru||'').split('\n\n').filter(Boolean).map(text=>`<p>${escapeHTML(text)}</p>`).join('');
+ return `<details class="jurisdiction-status"><summary>${escapeHTML(c.statusLabels.ru)}</summary>${paragraphs}${(c.statusReferences||[]).map(r=>`<a href="${safeLink(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(r.title)} ↗</a>`).join('')}</details>`;
 }
 function sourceHTML(s,{fullTitle=false}={}){
  const kind=t(({code:'kindCode',law:'kindLaw',portal:'kindPortal'})[s.kind]||'kindLaw');
@@ -506,7 +507,7 @@ function updateCamera(){updateHatchTransform();$('#worldMap').setAttribute('view
 function zoom(factor){const next=Math.min(16,Math.max(.5,state.zoom*factor)),scale=state.zoom/next;const[x,y,w,h]=state.camera;state.camera=[x+w*(1-scale)/2,y+h*(1-scale)/2,w*scale,h*scale];state.zoom=next;updateCamera();}
 function reset(){state.query='';state.letter='';state.region='Все страны';state.limit=12;$('#search').value='';render();updateURL();}
 async function init(){applyLocale();try{
- const getJSON=f=>fetch(f+'?v=20261215-rf').then(r=>{if(!r.ok)throw Error(r.status);return r.json();});let mapData;
+ const getJSON=f=>fetch(f+'?v=20261215-rf-r2').then(r=>{if(!r.ok)throw Error(r.status);return r.json();});let mapData;
  [state.entries,mapData,state.familyData]=await Promise.all([getJSON('jurisdictions.json'),getJSON('map.json'),getJSON('families.json')]);
  state.countries=state.entries.filter(entry=>!entry.parentId);
  state.map=mapData.features;state.worldMap=mapData.worldFeatures;state.mapLabels=mapData.labels||[];state.mapCountries=mapData.countries;$('#sourceCount').textContent=state.entries.length;
